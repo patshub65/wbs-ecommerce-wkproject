@@ -1,4 +1,4 @@
-{
+  {
   "compilerOptions": {
     /* Base Options: */
     "esModuleInterop": true, // Enables default imports from CommonJS modules
